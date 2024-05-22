@@ -3,3 +3,8 @@
     font-weight: bold;
     padding: 16px;
   }
+
+a {
+  color: steelblue; /* 修改为蓝色 */
+}
+  
